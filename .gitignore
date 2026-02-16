@@ -1,0 +1,54 @@
+# ==============================================================================
+# Gnanagamya .gitignore
+# ==============================================================================
+
+# --- Python -------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# --- Environment & Secrets (NEVER commit these) ------------------------------
+.env
+.env.*
+*.key
+*.pem
+*.secret
+secrets/
+credentials/
+
+# --- API Keys & Tokens -------------------------------------------------------
+# Any file that may contain API keys, tokens, or sensitive configuration
+*.token
+api_keys.*
+
+# --- YOLO Model Weights (large binary files) ---------------------------------
+*.pt
+*.onnx
+*.engine
+
+# --- IDE & Editor -------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- Virtual Environments -----------------------------------------------------
+venv/
+.venv/
+env/
+
+# --- Logs ---------------------------------------------------------------------
+*.log
+logs/
+
+# --- OS -----------------------------------------------------------------------
+Desktop.ini
+ehthumbs.db

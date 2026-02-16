@@ -1,0 +1,31 @@
+# =============================================================================
+# Gnanagamya Configuration
+# =============================================================================
+# Sensitive values (API keys, tokens) should use ${ENV_VAR_NAME} syntax.
+# Set the actual values in environment variables or a .env file.
+# NEVER commit real secrets to source control.
+# =============================================================================
+
+# --- Conversation Plugin (DialoGPT) -----------------------------------------
+ConversationPlugin:
+  Enabled: true
+  ModelName: "Microsoft/DialoGPT-medium"
+  Device: "cuda"                 # Use "cpu" if no GPU available
+
+# --- Detection Plugin (YOLO) ------------------------------------------------
+DetectionPlugin:
+  Enabled: true
+  ModelPath: "yolov5su.pt"       # Path to YOLO weights file
+
+# --- Speech Plugin (TTS + Recognition) --------------------------------------
+SpeechPlugin:
+  Enabled: true
+
+# --- Interaction Plugin (Main Loop) -----------------------------------------
+InteractionPlugin:
+  Enabled: true
+
+# --- Logging -----------------------------------------------------------------
+Logging:
+  Level: "INFO"                  # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  Format: "%(asctime)s [%(levelname)s] %(name)s: %(message)s"
